@@ -14,7 +14,7 @@ I build software for mobile devices and study how agents learn in simulated envi
 | [Zero](https://github.com/RezusDarsus/Zero) | How do memory and teaching affect survival? | Rust simulation · 50 pilot runs |
 | [EdgeBounty](https://github.com/RezusDarsus/EdgeBounty-Overview) | How can contributors avoid submitting duplicate images? | Hackathon prototype · mock USDC |
 | [OneUp](https://github.com/RezusDarsus/OneUp) | How can shared goals work across time zones? | Scheduled jobs, live notifications and optional AI planning |
-| [Gym Management API](https://github.com/RezusDarsus/SPRING-BOOT-REST-JWT) | How do trainers, trainees and sessions fit together? | Spring Boot, Hibernate and PostgreSQL |
+| [Gym CRM](https://github.com/RezusDarsus/Gym-Crm) | How can concurrent registrations and session bookings stay consistent? | [In-memory CRM](https://github.com/RezusDarsus/Gym-Crm/tree/main/core) and [Spring Boot REST API](https://github.com/RezusDarsus/Gym-Crm/tree/main/api) · PostgreSQL · 112 tests |
 
 ## Research interests
 
