@@ -1,66 +1,29 @@
-<h1 align="center">Hi, I'm Rezo Darsavelidze 👋</h1>
+# Rezo Darsavelidze
 
-<h3 align="center">
-Java / Spring Backend Developer • Computer Science Student • Software Engineer
-</h3>
+**Computer Science student at Kutaisi International University · Kutaisi, Georgia**
 
-<p align="center">
-  <a href="https://github.com/RezusDarsus">
-    <img src="https://komarev.com/ghpvc/?username=RezusDarsus&label=Profile%20Views&style=flat" alt="Profile Views" />
-  </a>
-</p>
+I build software for mobile devices and study how agents learn in simulated environments. My current work includes Seryva, an Android app that analyses content on the device, and Telos, a study of how robots spend a limited training budget.
 
----
+## Selected work
 
-## 👨‍💻 About Me
+| Project | Question or engineering problem | Evidence |
+| --- | --- | --- |
+| [Telos](https://github.com/RezusDarsus/Telos) | Does learning motion sequences help navigation? | [Working paper](https://github.com/RezusDarsus/Telos/blob/main/research/paper.pdf) · 46 paired runs |
+| [Seryva](https://github.com/RezusDarsus/Seryva-Overview) | How much filtering can happen on an Android phone? | Pre-release device checks and [open data](https://github.com/RezusDarsus/seryva-open-data) |
+| [AgroLens](https://github.com/RezusDarsus/AgroLens) | Can multiple views improve hazelnut grading? | 98.74% accuracy across 238 held-out nuts |
+| [Zero](https://github.com/RezusDarsus/Zero) | How do memory and teaching affect survival? | Rust simulation · 50 pilot runs |
+| [EdgeBounty](https://github.com/RezusDarsus/EdgeBounty-Overview) | How can contributors avoid submitting duplicate images? | Hackathon prototype · mock USDC |
+| [OneUp](https://github.com/RezusDarsus/OneUp) | How can shared goals work across time zones? | Scheduled jobs, live notifications and optional AI planning |
+| [Gym Management API](https://github.com/RezusDarsus/SPRING-BOOT-REST-JWT) | How do trainers, trainees and sessions fit together? | Spring Boot, Hibernate and PostgreSQL |
 
-I'm a Computer Science student and backend developer focused primarily on the Java ecosystem.
+## Research interests
 
-I enjoy building backend systems, REST APIs, distributed applications, AI-powered tools, and projects that solve real problems.
+Reinforcement learning and robot navigation, multi-agent simulation, computer vision and privacy-preserving mobile computing.
 
-- 🎓 Computer Science student at Kutaisi International University
-- ☕ Focused on Java, Spring Boot, REST APIs, PostgreSQL, and backend development
-- 🌱 Currently improving my Spring, DevOps, cloud, and system design skills
-- 🤖 Interested in AI-powered developer and education tools
-- 🧠 Building **StudyOS**, an intelligent learning workspace
-- 👨‍🏫 Experience teaching programming, including HTML, CSS, JavaScript, and Python
-- 🚀 Interested in backend engineering, distributed systems, cloud technologies, and AI
-- 📚 Constantly working on practical projects alongside university studies
+## Technical background
 
----
+- **Languages** — Kotlin, Java, Python, Rust, TypeScript and SQL
+- **Machine learning** — TensorFlow, Keras, ONNX Runtime and TensorFlow Lite
+- **Systems** — Android, Spring Boot, PostgreSQL, Docker, AWS and Cloudflare Workers
 
-
-## 🛠️ Tech Stack
-
-### Backend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven" />
-</p>
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
-</p>
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
-
-### DevOps & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,linux,idea,vscode" />
-</p>
-
-### Other Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,php" />
-</p>
-
----
-
+[LinkedIn](https://www.linkedin.com/in/rezo-darsavelidze/)
